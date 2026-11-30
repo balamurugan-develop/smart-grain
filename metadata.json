@@ -1,0 +1,6 @@
+{
+  "name": "Smart Grain AI",
+  "description": "Multi-spectral optical grain quality inspection and terminal triage dashboard calibrated to ISO-7971 and FGIS standards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
